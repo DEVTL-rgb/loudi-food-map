@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>娄底寻味 · 合成数据演示</title><style>*{box-sizing:border-box} :root{--red:#a83621;--ink:#252f29;--dim:#68695d;--green:#205f50;--border:#ded8c7;--paper:#fffdf7;--serif:"Songti SC","STSong","SimSun",serif}
+body{margin:0;color:var(--ink);background:#f5f2e9;font:14px/1.55 "Microsoft YaHei","PingFang SC",sans-serif}
+header,main{width:min(1440px,94vw);margin:auto} header,.brand,.tools,#line,.strip,.tabs,.actions,.resulttop,.chips,footer,form,label{display:flex;align-items:center}
+header,.strip,#line,footer,.resulttop{justify-content:space-between}header{padding:20px 0 17px;border-bottom:2px solid var(--ink)}
+.brand{gap:14px}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif)}h1{font-size:33px;line-height:1.18;letter-spacing:.08em}h2{font-size:22px}h3{font-size:22px;margin-bottom:6px}.brand span{font-size:11px;letter-spacing:.15em;color:var(--dim)}.tools{gap:16px}
+button,input,select{font:inherit;color:inherit;background:none;border:0}button,select,a,label:has(input[type=checkbox]){cursor:pointer}button{padding:5px 10px;border-radius:6px}button:hover,a:hover{color:var(--red);background:#f4e6d8}a{color:var(--green);text-underline-offset:4px}button:focus-visible,a:focus-visible{outline:3px solid #cc9342}#engine{font-size:12px;color:var(--green)}#engine:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:6px}#import{border:1px solid #b4b6a7}
+.search{padding:18px 0 12px} #form{background:var(--paper);border:1px solid #cbc6b6;border-radius:9px;padding:6px;gap:14px;box-shadow:0 2px 4px #42381905}
+label{gap:8px;color:var(--dim);font-size:13px}#form label{padding:0 15px;border-left:1px solid var(--border);height:30px}#form .query{border:0;flex:1}.query input{width:100%;font-size:16px}input,select{color:var(--ink);min-width:0}select{font-weight:bold}#budget{width:61px;font-size:17px;font-weight:bold}.go{background:var(--red);color:white;font-weight:bold;padding:11px 30px;font-size:15px}.go:hover{background:#912916;color:white}.chips{gap:6px;flex-wrap:wrap;margin:12px 0 8px}.chips button{padding:4px 12px;border:1px solid #d8d2c1;border-radius:20px;font-size:13px}.chips .on{border-color:var(--red);color:var(--red);background:#fbe6d9}.chips .camera{border-style:dashed;color:var(--green);margin-left:auto}#line{font-size:12px;color:var(--dim);gap:8px}#line label{white-space:nowrap}input[type=checkbox]{accent-color:var(--green)}#photos{color:var(--green);padding-top:8px}#photos button{border:1px solid var(--green);margin-left:6px}
+.layout{display:grid;grid-template-columns:minmax(322px,32%) 1fr;gap:18px;align-items:start}article,aside{border-radius:12px;border:1px solid var(--border);overflow:hidden;background:var(--paper)}.strip{padding:13px 18px;border-bottom:1px solid var(--border)}#num,#reset{font:13px "Microsoft YaHei";color:var(--dim)}
+#list{max-height:clamp(525px,47vw,674px);overflow:auto;scrollbar-width:thin}#list>button{display:block;width:100%;border-bottom:1px solid var(--border);text-align:left;padding:16px 16px 16px 20px;border-radius:0}
+#list>button.on{background:#f8ecdf;box-shadow:inset 4px 0 var(--red)}.resulttop{gap:10px;align-items:baseline}.resulttop strong{font-size:16px}.resulttop i{font:bold 15px Georgia;color:#9d8169;padding-right:10px}.on .resulttop i,.cost{color:var(--red)}.cost{font:700 19px Georgia;white-space:nowrap}.resultbody{margin-left:26px;font-size:13px;color:var(--dim)}.resultbody p{margin:6px 0}.reason{font-size:12px;color:var(--green)}.blank{padding:26px;font-size:15px;line-height:2;color:var(--dim)}
+.canvas{position:relative;background:radial-gradient(ellipse at 50% 46%,#fffbee,#f3ecd8);border-bottom:1px solid var(--border);overflow:hidden}.tabs{position:absolute;top:14px;left:15px;border-radius:7px;overflow:hidden;color:var(--green);font-size:13px;background:#fffdf5;border:1px solid #d8d4bc;z-index:2}.tabs button{border-radius:0;padding:7px 14px}.tabs button.on{color:white;background:var(--green)}#map{display:block;width:100%;min-height:320px;max-height:515px}#map [data-id],#map [data-region]{cursor:pointer}#map [data-region]:hover{filter:brightness(.94)}#map [data-id]:hover circle{fill:#b23f23}
+#caption{position:relative;bottom:0;font-size:12px;padding:6px 16px 10px;text-align:center;color:#605840}
+#detail{padding:18px 24px 21px;min-height:210px}.eyebrow{margin:0 0 6px;color:var(--red);font-weight:bold;letter-spacing:1px;font-size:12px}.hint{font-size:12px;color:var(--dim);margin-top:6px}.story{font:16px/1.65 var(--serif);margin:8px 0;color:#244d3f;font-weight:bold}.actions{gap:16px;flex-wrap:wrap;margin-top:10px;font-size:13px}.actions button{padding:5px 10px;background:#e5efe8;color:var(--green)}.tourrow{display:flex;align-items:center;gap:10px;border-top:1px solid var(--border);padding:8px 0}.tourrow span{flex:1}.tourrow button{font-weight:bold;padding-left:0;text-align:left}.tourrow a{white-space:nowrap;font-size:13px}
+footer{font-size:12px;color:var(--dim);padding:20px 0 26px;gap:10px}dialog{width:min(590px,92vw);border:1px solid var(--border);padding:24px;border-radius:14px;background:var(--paper);color:var(--ink)}dialog::backdrop{background:#232d27a8}dialog form{justify-content:flex-end}dialog p{margin:12px 0;line-height:1.8}dialog h2{font-size:24px}
+@media(max-width:930px){#engine{display:none}.layout{gap:10px;grid-template-columns:300px 1fr}.tools{gap:5px}#form{gap:4px}#form label{padding:0 7px}.go{padding:10px 20px}.query input{font-size:14px}.tabs button{padding:6px 8px}#detail{padding:14px}.chips{gap:4px}.chips button{padding:4px 9px}}
+@media(max-width:760px){header{padding:13px 0}.brand{gap:8px}.brand svg{width:37px}h1{font-size:23px}.brand span{font-size:9px;letter-spacing:0}.tools button{font-size:12px;padding:5px}.tools{gap:2px}.search{padding-top:12px}#form{flex-wrap:wrap;gap:6px;justify-content:space-between}#form .query{flex:0 0 100%;padding-bottom:5px;border-bottom:1px solid var(--border);height:35px}#form label:nth-child(2){border-left:0}#form label{font-size:12px;gap:2px;padding:0 5px}#budget{font-size:14px;width:42px}.go{font-size:13px;padding:7px 10px}.chips{gap:5px}.chips button{font-size:12px;padding:3px 9px}.chips .camera{margin-left:0}#line{align-items:flex-start}#line label{font-size:11px}.layout{display:flex;flex-direction:column}article,aside{width:100%}article{order:-1}.tabs{top:8px;left:8px;font-size:12px}.tabs button{padding:5px 10px}#map{min-height:0;margin-top:22px}#caption{font-size:11px;padding:2px 8px 8px}#detail h3{font-size:19px}.story{font-size:15px}footer{display:block}footer span{display:block}.actions{gap:9px}.tourrow{gap:5px}#list{max-height:440px}}
+@media print{.tools,.chips,#go,#reset,#line label,.actions,.tabs{display:none}#list{max-height:615px;overflow:hidden}.layout{grid-template-columns:32% 1fr} article{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<body>
+<header>
+<div class="brand"><svg viewBox="0 0 64 64" width="54" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#ad3320"/><g stroke="#fff8e5" fill="none" stroke-width="2.5" stroke-linecap="round"><path d="M12 31Q32 27 52 31Q49 48 32 49Q16 47 12 31ZM14 32Q32 39 50 32M24 52H40M20 26L50 11M27 26L53 16M20 16Q15 21 20 23M28 11Q23 16 27 18"/></g></svg>
+<div><h1>娄底寻味</h1><span>虚 构 数 据  ·  演 示 版</span></div></div>
+<div class="tools"><span id="engine"></span><button id="explain">数据与说明</button></div>
+</header>
+<main>
+<section class="search">
+<form id="form">
+<label class="query"><svg viewBox="0 0 24 24" width="21" stroke="currentColor" fill="none" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg><input id="q" aria-label="口味和菜名" placeholder="想吃什么？试试酸辣牛肚、三合汤" value="米粉" maxlength="100"></label>
+<label>地区<select id="area" aria-label="地区"><option value="">全部街区</option></select></label>
+<label>人均上限 <b>¥</b><input id="budget" aria-label="每店人均预算" type="number" min="1" max="9999" required value="50"></label>
+<button class="go" id="go">找美食　→</button>
+</form>
+<div class="chips" id="chips"></div>
+<div id="line"><span id="status" role="status"></span><span>演示用虚构店铺</span></div>
+<div id="photos" hidden></div>
+</section>
+<section class="layout">
+<aside><div class="strip"><h2>推荐食单 <span id="num"></span></h2><button id="reset">重置条件</button></div><div id="list"></div></aside>
+<article>
+<div class="canvas"><div class="tabs"><button id="city">街区分布</button><button id="zoom">店铺点位</button><button id="tour">寻味路线</button></div>
+<svg id="map" viewBox="0 0 800 410" aria-label="虚构街区及推荐点位图"></svg>
+<div id="caption"></div></div>
+<section id="detail"></section>
+</article></section>
+<footer>示例菜单、价格、街区和点位均为虚构。<span>仅供学习推荐算法与地图交互</span></footer>
+</main>
+<dialog id="modal"><form method="dialog"><button aria-label="关闭">关闭　×</button></form><div id="about"></div></dialog>
+<input id="photo" type="file" hidden accept="image/jpeg,image/png,image/webp">
+<script>const DB={"rows":[{"id":"DEMO01","name":"示例·竹篮粉铺","district":"甲街区","address":"虚构位置 · 甲街区示例点 1","price":14,"other_price":null,"cap":14,"dishes":["香菇鸡丝米粉","番茄鸡蛋粉","清汤米粉","溏心蛋"],"taste":["米粉","清淡","鲜香","鸡肉","家常"],"tags":["米粉","清淡","鲜香","鸡肉","家常"],"culture":"先尝一口清汤，再把鸡丝和香菇拌进粉里。","lat":0.253,"lng":0.518059,"crs":"synthetic","poi_id":1,"source":"虚构演示数据","evidence":"示例菜单和人均均由程序设定，仅用于演示匹配逻辑。","note":"虚构店铺，坐标仅作图示，不可用于导航。","url":"","list_url":"","culture_url":"","other":[],"active":true,"conflict":false,"reason":"","checked":"","verified":false,"review_status":"pending","review_date":""},{"id":"DEMO02","name":"示例·木勺汤馆","district":"甲街区","address":"虚构位置 · 甲街区示例点 2","price":32,"other_price":null,"cap":32,"dishes":["三合汤","蒸蛋","牛肉小炒","紫苏黄瓜"],"taste":["三合汤","酸辣","小炒","牛肉","家常"],"tags":["三合汤","酸辣","小炒","牛肉","家常"],"culture":"想喝酸辣热汤时，也可以配一碗蒸蛋。","lat":0.248,"lng":0.536117,"crs":"synthetic","poi_id":2,"source":"虚构演示数据","evidence":"示例菜单和人均均由程序设定，仅用于演示匹配逻辑。","note":"虚构店铺，坐标仅作图示，不可用于导航。","url":"","list_url":"","culture_url":"","other":[],"active":true,"conflict":false,"reason":"","checked":"","verified":false,"review_status":"pending","review_date":""},{"id":"DEMO03","name":"示例·糖水巷","district":"甲街区","address":"虚构位置 · 甲街区示例点 3","price":12,"other_price":null,"cap":12,"dishes":["桂花米糕","红豆汤","绿豆凉粉","椰奶冻"],"taste":["香甜","甜点","软糯","小吃"],"tags":["香甜","甜点","软糯","小吃"],"culture":"米糕软糯，搭配一勺红豆汤。","lat":0.237,"lng":0.523702,"crs":"synthetic","poi_id":3,"source":"虚构演示数据","evidence":"示例菜单和人均均由程序设定，仅用于演示匹配逻辑。","note":"虚构店铺，坐标仅作图示，不可用于导航。","url":"","list_url":"","culture_url":"","other":[],"active":true,"conflict":false,"reason":"","checked":"","verified":false,"review_status":"pending","review_date":""},{"id":"DEMO04","name":"示例·风车厨房","district":"乙街区","address":"虚构位置 · 乙街区示例点 1","price":46,"other_price":null,"cap":46,"dishes":["剁椒鱼头","豆腐汤","酸辣土豆丝","紫苏鱼块"],"taste":["鱼","鱼头","酸辣","香辣","豆腐"],"tags":["鱼","鱼头","酸辣","香辣","豆腐"],"culture":"用馒头蘸鱼头蒸出的汤汁，尝尝剁椒的味道。","lat":0.146,"lng":0.513544,"crs":"synthetic","poi_id":4,"source":"虚构演示数据","evidence":"示例菜单和人均均由程序设定，仅用于演示匹配逻辑。","note":"虚构店铺，坐标仅作图示，不可用于导航。","url":"","list_url":"","culture_url":"","other":[],"active":true,"conflict":false,"reason":"","checked":"","verified":false,"review_status":"pending","review_date":""},{"id":"DEMO05","name":"示例·朝露粥铺","district":"乙街区","address":"虚构位置 · 乙街区示例点 2","price":10,"other_price":null,"cap":10,"dishes":["小米南瓜粥","青菜粥","蒸山药","玉米饼"],"taste":["清淡","粥","软糯","家常"],"tags":["清淡","粥","软糯","家常"],"culture":"清早喝粥，配上热乎乎的玉米饼。","lat":0.141,"lng":0.531603,"crs":"synthetic","poi_id":5,"source":"虚构演示数据","evidence":"示例菜单和人均均由程序设定，仅用于演示匹配逻辑。","note":"虚构店铺，坐标仅作图示，不可用于导航。","url":"","list_url":"","culture_url":"","other":[],"active":true,"conflict":false,"reason":"","checked":"","verified":false,"review_status":"pending","review_date":""},{"id":"DEMO06","name":"示例·春笋小炒","district":"乙街区","address":"虚构位置 · 乙街区示例点 3","price":27,"other_price":null,"cap":27,"dishes":["腊肉炒笋","荷包蛋","家常豆腐","蒜苗肉片"],"taste":["腊肉","腊味","咸香","小炒","家常","豆腐"],"tags":["腊肉","腊味","咸香","小炒","家常","豆腐"],"culture":"鲜笋和腊肉放在一锅里，咸香里带着脆嫩。","lat":0.13,"lng":0.519187,"crs":"synthetic","poi_id":6,"source":"虚构演示数据","evidence":"示例菜单和人均均由程序设定，仅用于演示匹配逻辑。","note":"虚构店铺，坐标仅作图示，不可用于导航。","url":"","list_url":"","culture_url":"","other":[],"active":true,"conflict":false,"reason":"","checked":"","verified":false,"review_status":"pending","review_date":""},{"id":"DEMO07","name":"示例·蓝瓷粉馆","district":"丙街区","address":"虚构位置 · 丙街区示例点 1","price":16,"other_price":null,"cap":16,"dishes":["麻辣牛肉米粉","酸豆角拌粉","牛腩粉","豆花"],"taste":["牛肉","米粉","麻辣","酸辣","小吃"],"tags":["牛肉","米粉","麻辣","酸辣","小吃"],"culture":"把酸豆角切得细碎些，拌在米粉中更容易入口。","lat":0.254,"lng":0.162528,"crs":"synthetic","poi_id":7,"source":"虚构演示数据","evidence":"示例菜单和人均均由程序设定，仅用于演示匹配逻辑。","note":"虚构店铺，坐标仅作图示，不可用于导航。","url":"","list_url":"","culture_url":"","other":[],"active":true,"conflict":false,"reason":"","checked":"","verified":false,"review_status":"pending","review_date":""},{"id":"DEMO08","name":"示例·松果甜铺","district":"丙街区","address":"虚构位置 · 丙街区示例点 2","price":18,"other_price":null,"cap":18,"dishes":["芝麻糯米团","桂圆莲子羹","栗子糕","核桃酥"],"taste":["小吃","甜点","香甜","软糯","茶点"],"tags":["小吃","甜点","香甜","软糯","茶点"],"culture":"一软一脆的糯米团和桃酥，适合搭配淡茶。","lat":0.249,"lng":0.180587,"crs":"synthetic","poi_id":8,"source":"虚构演示数据","evidence":"示例菜单和人均均由程序设定，仅用于演示匹配逻辑。","note":"虚构店铺，坐标仅作图示，不可用于导航。","url":"","list_url":"","culture_url":"","other":[],"active":true,"conflict":false,"reason":"","checked":"","verified":false,"review_status":"pending","review_date":""},{"id":"DEMO09","name":"示例·青梅小馆","district":"丙街区","address":"虚构位置 · 丙街区示例点 3","price":38,"other_price":null,"cap":38,"dishes":["青梅焖鸭","豉香排骨","芋头蒸肉","香葱豆腐"],"taste":["鸭肉","家常","咸香","排骨","豆腐"],"tags":["鸭肉","家常","咸香","排骨","豆腐"],"culture":"青梅微酸，给慢焖的鸭肉添一点果香。","lat":0.238,"lng":0.168172,"crs":"synthetic","poi_id":9,"source":"虚构演示数据","evidence":"示例菜单和人均均由程序设定，仅用于演示匹配逻辑。","note":"虚构店铺，坐标仅作图示，不可用于导航。","url":"","list_url":"","culture_url":"","other":[],"active":true,"conflict":false,"reason":"","checked":"","verified":false,"review_status":"pending","review_date":""},{"id":"DEMO10","name":"示例·麦穗小店","district":"丁街区","address":"虚构位置 · 丁街区示例点 1","price":15,"other_price":null,"cap":15,"dishes":["麻辣豆腐","小葱拌面","香辣豆干","烤土豆"],"taste":["麻辣","豆腐","小吃","香辣"],"tags":["麻辣","豆腐","小吃","香辣"],"culture":"脆豆干和软豆腐，同样的豆香，两种口感。","lat":0.208,"lng":0.230248,"crs":"synthetic","poi_id":10,"source":"虚构演示数据","evidence":"示例菜单和人均均由程序设定，仅用于演示匹配逻辑。","note":"虚构店铺，坐标仅作图示，不可用于导航。","url":"","list_url":"","culture_url":"","other":[],"active":true,"conflict":false,"reason":"","checked":"","verified":false,"review_status":"pending","review_date":""},{"id":"DEMO11","name":"示例·浅湾鱼铺","district":"丁街区","address":"虚构位置 · 丁街区示例点 2","price":22,"other_price":null,"cap":22,"dishes":["鲜鱼米粉","丝瓜鱼汤","清蒸鱼片","小菜粥"],"taste":["鱼","米粉","清淡","鲜香","粥"],"tags":["鱼","米粉","清淡","鲜香","粥"],"culture":"鲜鱼汤煮粉，配丝瓜和一小碟青菜。","lat":0.203,"lng":0.248307,"crs":"synthetic","poi_id":11,"source":"虚构演示数据","evidence":"示例菜单和人均均由程序设定，仅用于演示匹配逻辑。","note":"虚构店铺，坐标仅作图示，不可用于导航。","url":"","list_url":"","culture_url":"","other":[],"active":true,"conflict":false,"reason":"","checked":"","verified":false,"review_status":"pending","review_date":""},{"id":"DEMO12","name":"示例·晚风食摊","district":"丁街区","address":"虚构位置 · 丁街区示例点 3","price":58,"other_price":null,"cap":58,"dishes":["香辣小虾","炒嗦螺","蒜香花甲","青椒鱿鱼"],"taste":["嗦螺","海鲜","香辣","小炒"],"tags":["嗦螺","海鲜","香辣","小炒"],"culture":"先上蒜香花甲，再尝辛香的小虾和嗦螺。","lat":0.192,"lng":0.235892,"crs":"synthetic","poi_id":12,"source":"虚构演示数据","evidence":"示例菜单和人均均由程序设定，仅用于演示匹配逻辑。","note":"虚构店铺，坐标仅作图示，不可用于导航。","url":"","list_url":"","culture_url":"","other":[],"active":true,"conflict":false,"reason":"","checked":"","verified":false,"review_status":"pending","review_date":""},{"id":"DEMO13","name":"示例·稻香食堂","district":"戊街区","address":"虚构位置 · 戊街区示例点 1","price":19,"other_price":null,"cap":19,"dishes":["腊肉炒米粉","酸辣藕丁","煎鸡蛋","蒸红薯"],"taste":["家常","米粉","腊肉","腊味","酸辣"],"tags":["家常","米粉","腊肉","腊味","酸辣"],"culture":"一盘炒米粉搭配脆藕丁，适合当作简餐。","lat":0.231,"lng":0.356659,"crs":"synthetic","poi_id":13,"source":"虚构演示数据","evidence":"示例菜单和人均均由程序设定，仅用于演示匹配逻辑。","note":"虚构店铺，坐标仅作图示，不可用于导航。","url":"","list_url":"","culture_url":"","other":[],"active":true,"conflict":false,"reason":"","checked":"","verified":false,"review_status":"pending","review_date":""},{"id":"DEMO14","name":"示例·山茶灶房","district":"戊街区","address":"虚构位置 · 戊街区示例点 2","price":35,"other_price":null,"cap":35,"dishes":["山茶油焖鸡","蒜香鸡翅","冬瓜汤","葱油拌饭"],"taste":["鸡肉","咸香","家常","鲜香"],"tags":["鸡肉","咸香","家常","鲜香"],"culture":"把鸡肉焖出的汁水浇在葱油饭上。","lat":0.226,"lng":0.374718,"crs":"synthetic","poi_id":14,"source":"虚构演示数据","evidence":"示例菜单和人均均由程序设定，仅用于演示匹配逻辑。","note":"虚构店铺，坐标仅作图示，不可用于导航。","url":"","list_url":"","culture_url":"","other":[],"active":true,"conflict":false,"reason":"","checked":"","verified":false,"review_status":"pending","review_date":""},{"id":"DEMO15","name":"示例·橙花茶亭","district":"戊街区","address":"虚构位置 · 戊街区示例点 3","price":20,"other_price":null,"cap":20,"dishes":["橙花奶茶","柠檬茶","花生饼","芋泥卷"],"taste":["茶点","甜点","香甜","软糯"],"tags":["茶点","甜点","香甜","软糯"],"culture":"午后切一块芋泥卷，配上清香的柠檬茶。","lat":0.215,"lng":0.362302,"crs":"synthetic","poi_id":15,"source":"虚构演示数据","evidence":"示例菜单和人均均由程序设定，仅用于演示匹配逻辑。","note":"虚构店铺，坐标仅作图示，不可用于导航。","url":"","list_url":"","culture_url":"","other":[],"active":true,"conflict":false,"reason":"","checked":"","verified":false,"review_status":"pending","review_date":""}],"borders":[{"type":"Feature","properties":{"name":"甲街区","centroid":[0.525959,0.247]},"geometry":{"type":"MultiPolygon","coordinates":[[[[0.448081,0.263],[0.46614,0.202],[0.501129,0.217],[0.569977,0.189],[0.64447,0.216],[0.611738,0.252],[0.624153,0.295],[0.582393,0.321],[0.573363,0.355],[0.505643,0.378],[0.436795,0.345],[0.448081,0.263]]]]}},{"type":"Feature","properties":{"name":"乙街区","centroid":[0.521445,0.14]},"geometry":{"type":"MultiPolygon","coordinates":[[[[0.428894,0.154],[0.414221,0.11],[0.458239,0.102],[0.503386,0.063],[0.566591,0.039],[0.637698,0.074],[0.62754,0.108],[0.659142,0.137],[0.620767,0.173],[0.64447,0.216],[0.569977,0.189],[0.501129,0.217],[0.46614,0.202],[0.428894,0.154]]]]}},{"type":"Feature","properties":{"name":"丙街区","centroid":[0.170429,0.248]},"geometry":{"type":"MultiPolygon","coordinates":[[[[0.060948,0.255],[0.092551,0.216],[0.137698,0.203],[0.174944,0.237],[0.223476,0.23],[0.281038,0.253],[0.267494,0.282],[0.293454,0.335],[0.260722,0.388],[0.21219,0.379],[0.173815,0.404],[0.136569,0.357],[0.082393,0.35],[0.040632,0.294],[0.060948,0.255]]]]}},{"type":"Feature","properties":{"name":"丁街区","centroid":[0.238149,0.202]},"geometry":{"type":"MultiPolygon","coordinates":[[[[0.126411,0.18],[0.172686,0.158],[0.197517,0.122],[0.248307,0.101],[0.292325,0.137],[0.320542,0.146],[0.341986,0.19],[0.31377,0.208],[0.281038,0.253],[0.223476,0.23],[0.174944,0.237],[0.137698,0.203],[0.126411,0.18]]]]}},{"type":"Feature","properties":{"name":"戊街区","centroid":[0.36456,0.225]},"geometry":{"type":"MultiPolygon","coordinates":[[[[0.267494,0.282],[0.281038,0.253],[0.31377,0.208],[0.341986,0.19],[0.320542,0.146],[0.36456,0.14],[0.414221,0.11],[0.428894,0.154],[0.46614,0.202],[0.448081,0.263],[0.436795,0.345],[0.395034,0.338],[0.344244,0.358],[0.293454,0.335],[0.267494,0.282]]]]}}],"affinity":{"DEMO01":{"三合汤":0.503856,"咸香":0.5182,"嗦螺":0.475545,"家常":0.490308,"小吃":0.457991,"小炒":0.447485,"排骨":0.436917,"海鲜":0.531694,"涟源合菜":0.535929,"清淡":0.445302,"牛肉":0.539583,"猪脚":0.489917,"甜点":0.448357,"米粉":0.702534,"粥":0.42026,"腊味":0.482157,"腊肉":0.45225,"茶点":0.537569,"豆腐":0.506535,"软糯":0.39217,"辣椒炒肉":0.482036,"酸爽":0.497594,"酸辣":0.457128,"香甜":0.479326,"香辣":0.462462,"鱼":0.435897,"鱼头":0.445677,"鲜香":0.613151,"鸡肉":0.556925,"鸭肉":0.520104,"麻辣":0.42873},"DEMO02":{"三合汤":0.642508,"咸香":0.481153,"嗦螺":0.404604,"家常":0.462074,"小吃":0.523728,"小炒":0.594283,"排骨":0.457193,"海鲜":0.513216,"涟源合菜":0.547915,"清淡":0.415597,"牛肉":0.657535,"猪脚":0.384454,"甜点":0.465608,"米粉":0.447599,"粥":0.383012,"腊味":0.516583,"腊肉":0.529597,"茶点":0.431215,"豆腐":0.458164,"软糯":0.368981,"辣椒炒肉":0.546221,"酸爽":0.486745,"酸辣":0.463491,"香甜":0.421933,"香辣":0.390135,"鱼":0.407931,"鱼头":0.425085,"鲜香":0.554736,"鸡肉":0.567128,"鸭肉":0.570442,"麻辣":0.407578},"DEMO03":{"三合汤":0.446866,"咸香":0.493384,"嗦螺":0.414886,"家常":0.415182,"小吃":0.493767,"小炒":0.404742,"排骨":0.37916,"海鲜":0.461645,"涟源合菜":0.418646,"清淡":0.347211,"牛肉":0.414814,"猪脚":0.370331,"甜点":0.491564,"米粉":0.515726,"粥":0.445766,"腊味":0.473864,"腊肉":0.368646,"茶点":0.486346,"豆腐":0.539793,"软糯":0.39985,"辣椒炒肉":0.327161,"酸爽":0.492217,"酸辣":0.486171,"香甜":0.486583,"香辣":0.423053,"鱼":0.408074,"鱼头":0.410559,"鲜香":0.533719,"鸡肉":0.353504,"鸭肉":0.381211,"麻辣":0.402493},"DEMO04":{"三合汤":0.461646,"咸香":0.43353,"嗦螺":0.418041,"家常":0.381139,"小吃":0.468504,"小炒":0.419943,"排骨":0.432946,"海鲜":0.512477,"涟源合菜":0.461108,"清淡":0.460777,"牛肉":0.459542,"猪脚":0.356282,"甜点":0.478693,"米粉":0.507978,"粥":0.432043,"腊味":0.46102,"腊肉":0.406829,"茶点":0.485314,"豆腐":0.585031,"软糯":0.366357,"辣椒炒肉":0.495962,"酸爽":0.526789,"酸辣":0.559931,"香甜":0.410095,"香辣":0.421332,"鱼":0.720977,"鱼头":0.703234,"鲜香":0.515244,"鸡肉":0.405641,"鸭肉":0.438714,"麻辣":0.494158},"DEMO05":{"三合汤":0.38743,"咸香":0.461469,"嗦螺":0.383892,"家常":0.522671,"小吃":0.538902,"小炒":0.491289,"排骨":0.453178,"海鲜":0.43059,"涟源合菜":0.461371,"清淡":0.43127,"牛肉":0.450989,"猪脚":0.413795,"甜点":0.476045,"米粉":0.480428,"粥":0.627373,"腊味":0.497624,"腊肉":0.42063,"茶点":0.444402,"豆腐":0.447347,"软糯":0.404435,"辣椒炒肉":0.398133,"酸爽":0.403336,"酸辣":0.40242,"香甜":0.434274,"香辣":0.404126,"鱼":0.35527,"鱼头":0.378459,"鲜香":0.482681,"鸡肉":0.457662,"鸭肉":0.440397,"麻辣":0.427528},"DEMO06":{"三合汤":0.438032,"咸香":0.520026,"嗦螺":0.382294,"家常":0.493431,"小吃":0.523424,"小炒":0.570663,"排骨":0.49814,"海鲜":0.462873,"涟源合菜":0.489626,"清淡":0.412652,"牛肉":0.685199,"猪脚":0.380975,"甜点":0.47207,"米粉":0.448606,"粥":0.475151,"腊味":0.672367,"腊肉":0.72141,"茶点":0.470694,"豆腐":0.593546,"软糯":0.389914,"辣椒炒肉":0.604945,"酸爽":0.43448,"酸辣":0.416635,"香甜":0.476622,"香辣":0.430127,"鱼":0.412136,"鱼头":0.434002,"鲜香":0.548588,"鸡肉":0.624664,"鸭肉":0.670557,"麻辣":0.398805},"DEMO07":{"三合汤":0.435854,"咸香":0.43011,"嗦螺":0.443225,"家常":0.363983,"小吃":0.524348,"小炒":0.468958,"排骨":0.455099,"海鲜":0.445987,"涟源合菜":0.467601,"清淡":0.37392,"牛肉":0.659898,"猪脚":0.418735,"甜点":0.44807,"米粉":0.636926,"粥":0.410042,"腊味":0.511419,"腊肉":0.526751,"茶点":0.494515,"豆腐":0.570695,"软糯":0.38489,"辣椒炒肉":0.509551,"酸爽":0.494363,"酸辣":0.539376,"香甜":0.386554,"香辣":0.415393,"鱼":0.404845,"鱼头":0.392541,"鲜香":0.490637,"鸡肉":0.508411,"鸭肉":0.569425,"麻辣":0.505534},"DEMO08":{"三合汤":0.43414,"咸香":0.540857,"嗦螺":0.431088,"家常":0.431538,"小吃":0.537045,"小炒":0.4779,"排骨":0.425282,"海鲜":0.485885,"涟源合菜":0.488289,"清淡":0.409811,"牛肉":0.4799,"猪脚":0.406857,"甜点":0.492299,"米粉":0.528733,"粥":0.474397,"腊味":0.553619,"腊肉":0.454841,"茶点":0.54984,"豆腐":0.508184,"软糯":0.475909,"辣椒炒肉":0.417056,"酸爽":0.51828,"酸辣":0.504279,"香甜":0.553463,"香辣":0.495497,"鱼":0.446171,"鱼头":0.460825,"鲜香":0.596698,"鸡肉":0.439653,"鸭肉":0.447974,"麻辣":0.437316},"DEMO09":{"三合汤":0.434725,"咸香":0.520117,"嗦螺":0.438391,"家常":0.518717,"小吃":0.495972,"小炒":0.485609,"排骨":0.564852,"海鲜":0.476501,"涟源合菜":0.496204,"清淡":0.381396,"牛肉":0.630648,"猪脚":0.403583,"甜点":0.433616,"米粉":0.478653,"粥":0.495082,"腊味":0.558052,"腊肉":0.565671,"茶点":0.459515,"豆腐":0.60941,"软糯":0.387896,"辣椒炒肉":0.508424,"酸爽":0.418986,"酸辣":0.43577,"香甜":0.471477,"香辣":0.449649,"鱼":0.41301,"鱼头":0.449305,"鲜香":0.560943,"鸡肉":0.586749,"鸭肉":0.694238,"麻辣":0.407806},"DEMO10":{"三合汤":0.378506,"咸香":0.498287,"嗦螺":0.373078,"家常":0.408932,"小吃":0.558083,"小炒":0.470775,"排骨":0.469963,"海鲜":0.411831,"涟源合菜":0.4189,"清淡":0.402664,"牛肉":0.483009,"猪脚":0.353908,"甜点":0.486541,"米粉":0.445258,"粥":0.530026,"腊味":0.535288,"腊肉":0.438229,"茶点":0.448542,"豆腐":0.720621,"软糯":0.328865,"辣椒炒肉":0.423367,"酸爽":0.40634,"酸辣":0.457314,"香甜":0.481544,"香辣":0.502795,"鱼":0.388437,"鱼头":0.3894,"鲜香":0.50222,"鸡肉":0.41888,"鸭肉":0.445692,"麻辣":0.514171},"DEMO11":{"三合汤":0.492433,"咸香":0.439175,"嗦螺":0.427494,"家常":0.416867,"小吃":0.452386,"小炒":0.438223,"排骨":0.412557,"海鲜":0.59747,"涟源合菜":0.50191,"清淡":0.443698,"牛肉":0.456975,"猪脚":0.437708,"甜点":0.450817,"米粉":0.61639,"粥":0.416854,"腊味":0.482987,"腊肉":0.412832,"茶点":0.512227,"豆腐":0.462038,"软糯":0.36058,"辣椒炒肉":0.405814,"酸爽":0.487278,"酸辣":0.454512,"香甜":0.397199,"香辣":0.35502,"鱼":0.705552,"鱼头":0.667453,"鲜香":0.608885,"鸡肉":0.423961,"鸭肉":0.459797,"麻辣":0.417074},"DEMO12":{"三合汤":0.426802,"咸香":0.580945,"嗦螺":0.550816,"家常":0.412734,"小吃":0.519155,"小炒":0.622692,"排骨":0.445829,"海鲜":0.5585,"涟源合菜":0.470992,"清淡":0.40107,"牛肉":0.505703,"猪脚":0.431174,"甜点":0.454719,"米粉":0.481463,"粥":0.422153,"腊味":0.484103,"腊肉":0.416321,"茶点":0.478714,"豆腐":0.431527,"软糯":0.437989,"辣椒炒肉":0.586323,"酸爽":0.530316,"酸辣":0.571256,"香甜":0.552869,"香辣":0.611824,"鱼":0.507352,"鱼头":0.484767,"鲜香":0.694404,"鸡肉":0.459081,"鸭肉":0.441293,"麻辣":0.524585},"DEMO13":{"三合汤":0.449533,"咸香":0.495593,"嗦螺":0.4442,"家常":0.454411,"小吃":0.481901,"小炒":0.531528,"排骨":0.498525,"海鲜":0.484385,"涟源合菜":0.524899,"清淡":0.383852,"牛肉":0.62363,"猪脚":0.435883,"甜点":0.481336,"米粉":0.634949,"粥":0.434567,"腊味":0.669217,"腊肉":0.681042,"茶点":0.514629,"豆腐":0.516716,"软糯":0.422054,"辣椒炒肉":0.593357,"酸爽":0.528581,"酸辣":0.518399,"香甜":0.457595,"香辣":0.438168,"鱼":0.415751,"鱼头":0.425764,"鲜香":0.56003,"鸡肉":0.612255,"鸭肉":0.622031,"麻辣":0.438337},"DEMO14":{"三合汤":0.512634,"咸香":0.551288,"嗦螺":0.413702,"家常":0.518012,"小吃":0.462551,"小炒":0.477894,"排骨":0.479447,"海鲜":0.535758,"涟源合菜":0.523253,"清淡":0.370973,"牛肉":0.535423,"猪脚":0.449658,"甜点":0.451325,"米粉":0.412732,"粥":0.440825,"腊味":0.549334,"腊肉":0.47463,"茶点":0.511531,"豆腐":0.440445,"软糯":0.389681,"辣椒炒肉":0.450659,"酸爽":0.493589,"酸辣":0.448602,"香甜":0.524003,"香辣":0.482995,"鱼":0.401171,"鱼头":0.424973,"鲜香":0.636417,"鸡肉":0.613213,"鸭肉":0.508368,"麻辣":0.424117},"DEMO15":{"三合汤":0.410791,"咸香":0.544247,"嗦螺":0.392752,"家常":0.452578,"小吃":0.501611,"小炒":0.467542,"排骨":0.442505,"海鲜":0.469757,"涟源合菜":0.472587,"清淡":0.413909,"牛肉":0.524795,"猪脚":0.425976,"甜点":0.526353,"米粉":0.453579,"粥":0.509099,"腊味":0.56162,"腊肉":0.483647,"茶点":0.657008,"豆腐":0.439619,"软糯":0.420858,"辣椒炒肉":0.482423,"酸爽":0.491623,"酸辣":0.501243,"香甜":0.573924,"香辣":0.531017,"鱼":0.430582,"鱼头":0.440874,"鲜香":0.583567,"鸡肉":0.47693,"鸭肉":0.459852,"麻辣":0.454843}}};</script><script>'use strict';
+const $=s=>document.getElementById(s), live=location.protocol==='http:'&&location.hostname==='127.0.0.1';
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const money=r=>r.other_price&&r.price!==r.other_price?'¥'+Math.min(r.price,r.other_price)+'–'+r.cap:'¥'+r.price;
+const short=r=>r.name.split(/[（(]/)[0], byId=id=>DB.rows.find(r=>r.id===id);
+const dist=(a,b)=>Math.hypot((a.lat-b.lat)*111.2,(a.lng-b.lng)*98.45);
+const locs=DB.borders.map(x=>x.properties.name);
+const presets=['米粉','三合汤','酸辣','麻辣','清淡','腊味','鱼头','家常','香甜','小吃'];
+let ranked=[],selected,view='city',seq=0;
+$('engine').textContent=live?'本地 AI 模式':'离线地图';
+$('area').innerHTML+=locs.map(d=>`<option>${d}</option>`).join('');
+$('chips').innerHTML=presets.map(s=>`<button data-flavor="${s}">${s}</button>`).join('')+'<button class="camera" id="camera">＋ 以图找菜</button>';
+const words=Object.keys(Object.values(DB.affinity)[0]);
+function gram(s){return new Set((s.match(/[\u3400-\u9fff]+/g)||[]).flatMap(w=>Array.from(w.slice(1),(_,i)=>w.slice(i,i+2))))}
+function offline(q,cap,area){
+  const mild=/不吃辣|不要辣|无辣|不能吃辣|不辣|忌辣/.test(q);
+  if(mild) q='清淡 '+q.replace(/不吃辣|不要辣|无辣|不能吃辣|不辣|忌辣/g,'');
+  const tags=words.filter(w=>q.includes(w)), g=gram(q),out=[];
+  for(const r of DB.rows){
+    if(!r.active||r.cap>cap||area&&area!==r.district)continue;
+    const text=[...r.tags,...r.dishes,r.name].join(' '),rg=gram(text);
+    if(mild&&(!r.tags.includes('清淡')||/[辣椒]/.test(text)))continue;
+    let sem=tags.length?tags.reduce((s,t)=>s+DB.affinity[r.id][t],0)/tags.length:.5;
+    let lit=q.length===1?Number(text.includes(q)):[...g].filter(x=>rg.has(x)).length/Math.max(g.size,1);
+    let tag=tags.filter(x=>r.tags.includes(x)).length/Math.max(tags.length,1);
+    out.push({id:r.id,score:.45*sem+.30*lit+.10*tag+.15*(1-r.cap/cap),literal:lit,tag,semantic:sem});
+  }
+  out.sort((a,b)=>b.score-a.score||byId(a.id).cap-byId(b.id).cap||a.id.localeCompare(b.id));
+  return {items:out,tags,message:tags.length?'离线使用预计算的 BGE 标签向量':'按菜名片段和价格排序'};
+}
+async function search(e){
+  if(e)e.preventDefault();
+  if(!$('form').reportValidity())return;
+  const curr=++seq,q=$('q').value.trim(),cap=+$('budget').value,area=$('area').value;
+  let ans;
+  for(const b of document.querySelectorAll('[data-flavor]'))b.classList.toggle('on',q===b.dataset.flavor);
+  const n=q.match(/(?:不超过|人均|预算|最多|上限)\s*(\d{1,4})\s*(?:块|元)?/);
+  if(n&&+n[1]>0&&+n[1]<cap){$('budget').value=n[1];return search()}
+  if(live){
+    $('status').textContent='正在本机解析口味与计算向量…';
+    try{ans=await post('/query',{q,cap,area})}
+    catch{ans=offline(q,cap,area);ans.message='本地模型不可用，已切换离线排序'}
+  }else ans=offline(q,cap,area);
+  if(curr!==seq)return;
+  ranked=ans.items.map(x=>({...byId(x.id),...x}));
+  ranked.forEach((r,i)=>{r.order=i+1;r.matched=ans.tags.filter(x=>r.tags.includes(x))});
+  const isUnknown=q&&ranked.length&&!ranked.some(r=>r.literal>0||r.tag>0);
+  $('status').textContent=ans.message+(ans.tags.length?' · '+ans.tags.join('、'):'')+(isUnknown?' · 未命中菜名或标签，仅列相近候选':'')+' · 每店限额，口味为菜名推断';
+  selected=ranked[0];view=area?'zoom':'city';$('list').scrollTop=0;
+  render()
+}
+function select(id,next){
+  selected=ranked.find(r=>r.id===id)||selected;
+  view=next||view;render();
+  let el=$('list').querySelector('.on');
+  if(el)$('list').scrollTop=el.offsetTop-$('list').offsetTop;
+  if(innerWidth<760)$('map').scrollIntoView({block:'start',behavior:'smooth'})
+}
+function render(){
+  $('num').textContent=ranked.length+' 家候选';
+  $('list').innerHTML=ranked.map((r,i)=>`<button data-choose="${r.id}" class="${r.id===selected.id?'on':''}"><div class="resulttop"><strong><i>${String(i+1).padStart(2,'0')}</i>${esc(short(r))}</strong><b class="cost">${money(r)}</b></div><div class="resultbody"><p>${r.district}　${esc(r.dishes.slice(0,2).join(' / '))}</p><div class="reason">${r.matched.length?'偏好相符　'+esc(r.matched.join('、')):r.literal>0?'有相同菜名或字词':'其他候选'}</div></div></button>`).join('')||'<p class="blank">没有符合条件的店。请调整预算或地区。</p>';
+  for(const mode of ['city','tour','zoom'])$(mode).classList.toggle('on',mode===view);
+  if(!selected){$('map').innerHTML='';$('caption').textContent='当前没有符合条件的点位';$('detail').innerHTML='<p class="blank">暂无结果。资料不全时，地图会保留空白。</p>';return}
+  const r=selected;
+  if(view==='tour'){tour(r);return}
+  if(view==='zoom')pinmap(ranked.filter(x=>x.district===r.district),false);else citymap();
+  $('detail').innerHTML=`<div class="eyebrow">${r.district}　 /　${r.id}　 /　人均 ${money(r)}</div>
+  <h3>${esc(r.name)}</h3><p>${esc(r.address)}　</p>
+  <p class="story">${esc(r.culture)}</p><p>菜品线索　${esc(r.dishes.join('、'))}</p>
+  <p class="hint">${esc(r.note)}${r.other_price?' 检索按较高价计算。':''}</p>
+  <div class="actions"><button id="plan">从这里规划路线 →</button><button id="why">推荐依据</button></div>`;
+  $('plan').onclick=()=>{view='tour';render()};
+  $('why').onclick=()=>show(`<h2>${esc(r.name)}</h2><p>语义相似度 ${r.semantic.toFixed(3)}，字词重合度 ${r.literal.toFixed(3)}，偏好标签覆盖 ${r.tag.toFixed(3)}，综合分 ${r.score.toFixed(3)}。分值用来排序，不能解释成满意概率。</p><p>${esc(r.evidence)}</p><p>${esc(r.note)}</p>`)
+}
+const paper=`<defs><pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".8" fill="#977e43" opacity=".18"/></pattern><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(33)"><path d="M0 0V6" stroke="#294b39" stroke-width=".8" opacity=".17"/></pattern>
+<g id="hill" stroke="#708977" stroke-linejoin="round" stroke-width="1.5"><path d="M0 40Q16 25 25 8L36 20L49 0L75 40" fill="#c3ceb3"/><path d="M26 40L49 0L44 21L54 14L75 40M8 36L24 13L19 33" fill="#95ad91"/><path d="M0 44H60M45 48H79" fill="none"/></g></defs>
+<rect width="800" height="410" fill="url(#dots)"/><g transform="translate(748,48)" fill="#355142"><text x="0" y="-17" font-size="13" text-anchor="middle" font-family="Georgia">N</text><path d="M0 -12L-7 13L0 8L7 13Z"/><path d="M0 -7V6L5 10Z" fill="#fff8ea"/></g>`;
+function citymap(){
+  const geo=DB.borders,coords=geo.flatMap(o=>o.geometry.coordinates.flat(2));
+  const xs=coords.map(p=>p[0]),ys=coords.map(p=>p[1]),left=Math.min(...xs),top=Math.max(...ys);
+  const scale=Math.min(714/((Math.max(...xs)-left)*.886),365/(top-Math.min(...ys)));
+  const px=([x,y])=>[400+(x-(left+Math.max(...xs))/2)*scale*.886,218+((top+Math.min(...ys))/2-y)*scale];
+  let svg=paper+`<use href="#hill" transform="translate(59 302) scale(1.2)"/><use href="#hill" transform="translate(120 332) scale(.72)"/><use href="#hill" transform="translate(611 73) scale(.8)"/><g transform="translate(682 97)" fill="none" stroke="#65836c" stroke-width="2"><path d="M-7 -5q6 -2 12 5q4 -8 13 -10M20 -20q4 -1 8 4q5 -6 10 -7"/></g>`;
+  let pins='';
+  const colors=['#a6c8b3','#e6c893','#c3d4b1','#e5b597','#a7c8c2'];
+  geo.forEach((o,i)=>{
+    const name=o.properties.name,group=ranked.filter(r=>r.district===name),active=selected.district===name;
+    const path=o.geometry.coordinates.map(poly=>poly.map(ring=>'M'+ring.map(p=>px(p).map(x=>x.toFixed(1)).join(',')).join('L')+'Z').join('')).join('');
+    svg+=`<g data-region="${name}"><path d="${path}" stroke="#fffcf2" stroke-width="4" stroke-linejoin="round" fill="${group.length?colors[i]:'#e3dfcf'}"/><path d="${path}" fill="url(#hatch)" stroke="#626d53" stroke-width=".75"/></g>`;
+    const pos=px(o.properties.centroid),item=active?selected:group[0];
+    let [x,y]=item?px([item.lng,item.lat]):pos;
+    
+    const tx=pos[0],ty=pos[1]+[-46,46,-46,48,-46][i],bg=active?'#a83621':'#285847';
+    pins+=`<g ${group.length?'data-region="'+name+'" tabindex="0" role="button" aria-label="'+name+'共'+group.length+'家"':''}>
+    <path d="M${x} ${y}L${tx} ${ty}" stroke="${bg}" fill="none" stroke-width="1.5"/>
+    <circle cx="${x}" cy="${y}" r="${active?10:7}" fill="${bg}" stroke="white" stroke-width="3"/>
+    <rect x="${tx-58}" y="${ty-18}" width="116" height="36" rx="6" fill="${group.length?bg:'#868578'}"/>
+    <text x="${tx}" y="${ty+6}" text-anchor="middle" font-size="17" font-weight="bold" fill="#fffdf1">${name} ${group.length}</text></g>`
+  });
+  $('map').innerHTML=svg+pins;
+  $('caption').textContent='点击街区查看各店位置　·　数字为预算内候选家数，圆点为区内代表店'
+}
+
+
+function pinmap(rows,route){
+ const xs=rows.map(x=>x.lng),ys=rows.map(x=>x.lat),cx=(Math.max(...xs)+Math.min(...xs))/2,cy=(Math.max(...ys)+Math.min(...ys))/2;
+ const scale=Math.min(555/Math.max(.4,(Math.max(...xs)-Math.min(...xs))*98.45),240/Math.max(.4,(Math.max(...ys)-Math.min(...ys))*111.2));
+ const pts=rows.map(x=>[400+(x.lng-cx)*98.45*scale,233+(cy-x.lat)*111.2*scale]);
+ const grid=[.05,.1,.2,.5,1,2,5,10,20,50,100].find(x=>x*scale>=70)||100,step=grid*scale;
+ let svg=paper,labels='',dots='',busy=[];
+ for(let i=400%step;i<740;i+=step)if(i>75)svg+=`<line x1="${i}" y1="65" x2="${i}" y2="405" stroke="#ded8bc"/><text x="${i}" y="83" font-size="12" fill="#807760">${(cx+(i-400)/scale/98.45).toFixed(3)}°E</text>`;
+ for(let j=233%step;j<410;j+=step)if(j>103&&j<360)svg+=`<path d="M0 ${j}H800" stroke="#ded8bc"/><text x="8" y="${j-4}" font-size="12" fill="#807760">${(cy-(j-233)/scale/111.2).toFixed(3)}°N</text>`;
+ if(route) svg+=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" stroke="#b83620" stroke-width="4" fill="none" stroke-dasharray="9 6"/>`;
+ pts.forEach(([x,y],i)=>{
+   const r=rows[i],active=r.id===selected.id,c=active?'#ae351f':'#215e50';
+   let a=x,b=y;
+   for(let k=0;k<150&&busy.some(([u,v])=>Math.hypot(u-a,v-b)<37);k++){
+     a=x+Math.cos(k*2.4)*Math.sqrt(k+1)*15;b=y+Math.sin(k*2.4)*Math.sqrt(k+1)*15;
+     a=Math.min(773,Math.max(32,a));b=Math.min(377,Math.max(95,b));
+   }
+   busy.push([a,b]);
+   svg+=`<path d="M${x} ${y}L${a} ${b}" stroke="#485f47"/><circle cx="${x}" cy="${y}" r="4" fill="#232e27"/>`;
+   dots+=`<g data-id="${r.id}" tabindex="0" role="button" aria-label="${esc(r.name)}"><title>${esc(r.name)}　${money(r)}</title><circle cx="${a}" cy="${b}" r="17" stroke="#fff8e7" stroke-width="3" fill="${c}"/><text text-anchor="middle" x="${a}" y="${b+6}" font-size="17" font-weight="700" fill="white">${route?i+1:r.order}</text></g>`;
+   if(route||active||rows.length<=3){
+     let t=short(r).slice(0,9),w=t.length*17+18,l=Math.max(4,Math.min(796-w,a-w/2)),h=b>320?b-51:b+22;
+     labels+=`<g data-id="${r.id}"><rect x="${l}" y="${h}" width="${w}" height="29" rx="5" fill="#fffdf7" stroke="#d0c5a8"/><text x="${l+w/2}" y="${h+20}" fill="${c}" text-anchor="middle" font-weight="bold" font-size="16">${esc(t)}</text></g>`
+   }
+ });
+ $('map').innerHTML=svg+labels+dots+`<path d="M24 382v6h${step}v-6" stroke="#354838" stroke-width="2" fill="none"/><text x="30" y="379" font-size="14" fill="#354838">${grid} km</text>`;
+ $('caption').textContent=selected.district+'　·　'+(route?'序号为游览次序，虚线为直线示意':'序号对应食单名次，重叠点由引线标出')+'　·　虚构坐标'
+}
+function tour(start){
+ let stops=[start],sum=0,km=[];
+ while(stops.length<3){
+   const prev=stops.at(-1);
+   const next=ranked.filter(r=>r.district===start.district&&!stops.includes(r)&&dist(prev,r)<=5)
+     .sort((a,b)=>(b.score-.12*dist(prev,b))-(a.score-.12*dist(prev,a)))[0];
+   if(!next)break;
+   let d=dist(prev,next);km.push(d);sum+=d;stops.push(next)
+ }
+ pinmap(stops,true);
+ $('detail').innerHTML=`<h3>${start.district}寻味路线　${stops.length} 站</h3><p class="hint">${stops.length>1?'直线合计约 '+sum.toFixed(2)+' 公里。按同区、单段直线不超过 5 公里选点，路线仅作示意。':'同区 5 公里内没有第二家符合条件的店，可换起点或调整预算。'} 每站消费一次，按较高人均合计约 ¥${stops.reduce((s,r)=>s+r.cap,0)}。</p>`+
+ stops.map((r,i)=>`<div class="tourrow"><b>0${i+1}</b><span><button data-choose="${r.id}">${esc(r.name)}</button>${money(r)}<br>${esc(r.dishes[0])} ${i?'　·　距上站直线 '+km[i-1].toFixed(2)+' km':''}</span></div>`).join('')
+}
+function show(html){$('about').innerHTML=html;$('modal').showModal()}
+function activate(e){
+ const t=e.target.closest('[data-region],[data-id],[data-choose],[data-flavor]');
+ if(!t)return;
+ if(t.dataset.region){let r=ranked.find(x=>x.district===t.dataset.region);if(r)select(selected.district===t.dataset.region?selected.id:r.id,'zoom')}
+ if(t.dataset.id||t.dataset.choose)select(t.dataset.id||t.dataset.choose,'zoom');
+ if(t.dataset.flavor){$('q').value=t.dataset.flavor;search()}
+}
+document.addEventListener('click',activate);
+$('map').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();activate(e)}};
+$('form').onsubmit=search;
+
+$('area').onchange=()=>search();
+for(const mode of ['tour','zoom','city'])$(mode).onclick=()=>{view=mode;render()};
+$('reset').onclick=()=>{$('q').value='';$('budget').value=80;$('area').value='';$('photos').hidden=true;search()};
+$('explain').onclick=()=>show('<h2>合成数据演示</h2><p>示例包含 5 个虚构街区和 15 家虚构店铺。所有价格和位置均为演示数据，不能用于导航。</p><p>系统先筛选预算和地区，再依据语义相似度、字词重合、标签匹配和预算余量排序。地图数字为符合预算条件的候选数。</p><p>离线版使用预计算标签向量。运行 Python 服务后可用 Qwen、BGE 和 CLIP 处理偏好及照片。</p>');
+async function post(url,payload){
+ const resp=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+ if(!resp.ok)throw Error('服务暂不可用');
+ return resp.json()
+}
+$('camera').onclick=()=>{
+ if(!live)return show('<h2>用照片找口味</h2><p>请先在项目目录运行 <code>python app.py</code>，从本机网址打开地图，再选择一张菜品照片。图片只在本机处理，离线单文件不含模型权重。</p>');
+ $('photo').click()
+};
+$('photo').onchange=async e=>{
+ let file=e.target.files[0];if(!file)return;
+ if(file.size>6000000){show('<p>请选择小于 6 MB 的菜品照片。</p>');return}
+ const box=$('photos');box.hidden=false;box.textContent='本机 CLIP 识别中…';
+ try{
+  const resp=await fetch('/photo',{method:'POST',headers:{'Content-Type':'application/octet-stream'},body:file});
+  const a=await resp.json();if(!resp.ok)throw Error();
+  box.innerHTML='仅供参考，请选一个接近的类别 '+a.filter(x=>x.tag!=='其他').map(x=>`<button data-flavor="${esc(x.tag)}">${esc(x.tag)}</button>`).join('')
+ }catch{box.textContent='识别失败，请检查图片格式或本地模型。'}finally{e.target.value=''}
+};
+search();
+
+</script></body></html>

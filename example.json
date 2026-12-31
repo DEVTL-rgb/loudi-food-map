@@ -1,0 +1,1087 @@
+{
+  "rows": [
+    {
+      "id": "DEMO01",
+      "name": "示例·竹篮粉铺",
+      "district": "甲街区",
+      "address": "虚构位置 · 甲街区示例点 1",
+      "price": 14,
+      "other_price": null,
+      "cap": 14,
+      "dishes": [
+        "香菇鸡丝米粉",
+        "番茄鸡蛋粉",
+        "清汤米粉",
+        "溏心蛋"
+      ],
+      "taste": [
+        "米粉",
+        "清淡",
+        "鲜香",
+        "鸡肉",
+        "家常"
+      ],
+      "tags": [
+        "米粉",
+        "清淡",
+        "鲜香",
+        "鸡肉",
+        "家常"
+      ],
+      "culture": "先尝一口清汤，再把鸡丝和香菇拌进粉里。",
+      "lat": 0.253,
+      "lng": 0.518059,
+      "crs": "synthetic",
+      "poi_id": 1,
+      "source": "虚构演示数据",
+      "evidence": "示例菜单和人均均由程序设定，仅用于演示匹配逻辑。",
+      "note": "虚构店铺，坐标仅作图示，不可用于导航。",
+      "url": "",
+      "list_url": "",
+      "culture_url": "",
+      "other": [],
+      "active": true,
+      "conflict": false,
+      "reason": "",
+      "checked": "",
+      "verified": false,
+      "review_status": "pending",
+      "review_date": ""
+    },
+    {
+      "id": "DEMO02",
+      "name": "示例·木勺汤馆",
+      "district": "甲街区",
+      "address": "虚构位置 · 甲街区示例点 2",
+      "price": 32,
+      "other_price": null,
+      "cap": 32,
+      "dishes": [
+        "三合汤",
+        "蒸蛋",
+        "牛肉小炒",
+        "紫苏黄瓜"
+      ],
+      "taste": [
+        "三合汤",
+        "酸辣",
+        "小炒",
+        "牛肉",
+        "家常"
+      ],
+      "tags": [
+        "三合汤",
+        "酸辣",
+        "小炒",
+        "牛肉",
+        "家常"
+      ],
+      "culture": "想喝酸辣热汤时，也可以配一碗蒸蛋。",
+      "lat": 0.248,
+      "lng": 0.536117,
+      "crs": "synthetic",
+      "poi_id": 2,
+      "source": "虚构演示数据",
+      "evidence": "示例菜单和人均均由程序设定，仅用于演示匹配逻辑。",
+      "note": "虚构店铺，坐标仅作图示，不可用于导航。",
+      "url": "",
+      "list_url": "",
+      "culture_url": "",
+      "other": [],
+      "active": true,
+      "conflict": false,
+      "reason": "",
+      "checked": "",
+      "verified": false,
+      "review_status": "pending",
+      "review_date": ""
+    },
+    {
+      "id": "DEMO03",
+      "name": "示例·糖水巷",
+      "district": "甲街区",
+      "address": "虚构位置 · 甲街区示例点 3",
+      "price": 12,
+      "other_price": null,
+      "cap": 12,
+      "dishes": [
+        "桂花米糕",
+        "红豆汤",
+        "绿豆凉粉",
+        "椰奶冻"
+      ],
+      "taste": [
+        "香甜",
+        "甜点",
+        "软糯",
+        "小吃"
+      ],
+      "tags": [
+        "香甜",
+        "甜点",
+        "软糯",
+        "小吃"
+      ],
+      "culture": "米糕软糯，搭配一勺红豆汤。",
+      "lat": 0.237,
+      "lng": 0.523702,
+      "crs": "synthetic",
+      "poi_id": 3,
+      "source": "虚构演示数据",
+      "evidence": "示例菜单和人均均由程序设定，仅用于演示匹配逻辑。",
+      "note": "虚构店铺，坐标仅作图示，不可用于导航。",
+      "url": "",
+      "list_url": "",
+      "culture_url": "",
+      "other": [],
+      "active": true,
+      "conflict": false,
+      "reason": "",
+      "checked": "",
+      "verified": false,
+      "review_status": "pending",
+      "review_date": ""
+    },
+    {
+      "id": "DEMO04",
+      "name": "示例·风车厨房",
+      "district": "乙街区",
+      "address": "虚构位置 · 乙街区示例点 1",
+      "price": 46,
+      "other_price": null,
+      "cap": 46,
+      "dishes": [
+        "剁椒鱼头",
+        "豆腐汤",
+        "酸辣土豆丝",
+        "紫苏鱼块"
+      ],
+      "taste": [
+        "鱼",
+        "鱼头",
+        "酸辣",
+        "香辣",
+        "豆腐"
+      ],
+      "tags": [
+        "鱼",
+        "鱼头",
+        "酸辣",
+        "香辣",
+        "豆腐"
+      ],
+      "culture": "用馒头蘸鱼头蒸出的汤汁，尝尝剁椒的味道。",
+      "lat": 0.146,
+      "lng": 0.513544,
+      "crs": "synthetic",
+      "poi_id": 4,
+      "source": "虚构演示数据",
+      "evidence": "示例菜单和人均均由程序设定，仅用于演示匹配逻辑。",
+      "note": "虚构店铺，坐标仅作图示，不可用于导航。",
+      "url": "",
+      "list_url": "",
+      "culture_url": "",
+      "other": [],
+      "active": true,
+      "conflict": false,
+      "reason": "",
+      "checked": "",
+      "verified": false,
+      "review_status": "pending",
+      "review_date": ""
+    },
+    {
+      "id": "DEMO05",
+      "name": "示例·朝露粥铺",
+      "district": "乙街区",
+      "address": "虚构位置 · 乙街区示例点 2",
+      "price": 10,
+      "other_price": null,
+      "cap": 10,
+      "dishes": [
+        "小米南瓜粥",
+        "青菜粥",
+        "蒸山药",
+        "玉米饼"
+      ],
+      "taste": [
+        "清淡",
+        "粥",
+        "软糯",
+        "家常"
+      ],
+      "tags": [
+        "清淡",
+        "粥",
+        "软糯",
+        "家常"
+      ],
+      "culture": "清早喝粥，配上热乎乎的玉米饼。",
+      "lat": 0.141,
+      "lng": 0.531603,
+      "crs": "synthetic",
+      "poi_id": 5,
+      "source": "虚构演示数据",
+      "evidence": "示例菜单和人均均由程序设定，仅用于演示匹配逻辑。",
+      "note": "虚构店铺，坐标仅作图示，不可用于导航。",
+      "url": "",
+      "list_url": "",
+      "culture_url": "",
+      "other": [],
+      "active": true,
+      "conflict": false,
+      "reason": "",
+      "checked": "",
+      "verified": false,
+      "review_status": "pending",
+      "review_date": ""
+    },
+    {
+      "id": "DEMO06",
+      "name": "示例·春笋小炒",
+      "district": "乙街区",
+      "address": "虚构位置 · 乙街区示例点 3",
+      "price": 27,
+      "other_price": null,
+      "cap": 27,
+      "dishes": [
+        "腊肉炒笋",
+        "荷包蛋",
+        "家常豆腐",
+        "蒜苗肉片"
+      ],
+      "taste": [
+        "腊肉",
+        "腊味",
+        "咸香",
+        "小炒",
+        "家常",
+        "豆腐"
+      ],
+      "tags": [
+        "腊肉",
+        "腊味",
+        "咸香",
+        "小炒",
+        "家常",
+        "豆腐"
+      ],
+      "culture": "鲜笋和腊肉放在一锅里，咸香里带着脆嫩。",
+      "lat": 0.13,
+      "lng": 0.519187,
+      "crs": "synthetic",
+      "poi_id": 6,
+      "source": "虚构演示数据",
+      "evidence": "示例菜单和人均均由程序设定，仅用于演示匹配逻辑。",
+      "note": "虚构店铺，坐标仅作图示，不可用于导航。",
+      "url": "",
+      "list_url": "",
+      "culture_url": "",
+      "other": [],
+      "active": true,
+      "conflict": false,
+      "reason": "",
+      "checked": "",
+      "verified": false,
+      "review_status": "pending",
+      "review_date": ""
+    },
+    {
+      "id": "DEMO07",
+      "name": "示例·蓝瓷粉馆",
+      "district": "丙街区",
+      "address": "虚构位置 · 丙街区示例点 1",
+      "price": 16,
+      "other_price": null,
+      "cap": 16,
+      "dishes": [
+        "麻辣牛肉米粉",
+        "酸豆角拌粉",
+        "牛腩粉",
+        "豆花"
+      ],
+      "taste": [
+        "牛肉",
+        "米粉",
+        "麻辣",
+        "酸辣",
+        "小吃"
+      ],
+      "tags": [
+        "牛肉",
+        "米粉",
+        "麻辣",
+        "酸辣",
+        "小吃"
+      ],
+      "culture": "把酸豆角切得细碎些，拌在米粉中更容易入口。",
+      "lat": 0.254,
+      "lng": 0.162528,
+      "crs": "synthetic",
+      "poi_id": 7,
+      "source": "虚构演示数据",
+      "evidence": "示例菜单和人均均由程序设定，仅用于演示匹配逻辑。",
+      "note": "虚构店铺，坐标仅作图示，不可用于导航。",
+      "url": "",
+      "list_url": "",
+      "culture_url": "",
+      "other": [],
+      "active": true,
+      "conflict": false,
+      "reason": "",
+      "checked": "",
+      "verified": false,
+      "review_status": "pending",
+      "review_date": ""
+    },
+    {
+      "id": "DEMO08",
+      "name": "示例·松果甜铺",
+      "district": "丙街区",
+      "address": "虚构位置 · 丙街区示例点 2",
+      "price": 18,
+      "other_price": null,
+      "cap": 18,
+      "dishes": [
+        "芝麻糯米团",
+        "桂圆莲子羹",
+        "栗子糕",
+        "核桃酥"
+      ],
+      "taste": [
+        "小吃",
+        "甜点",
+        "香甜",
+        "软糯",
+        "茶点"
+      ],
+      "tags": [
+        "小吃",
+        "甜点",
+        "香甜",
+        "软糯",
+        "茶点"
+      ],
+      "culture": "一软一脆的糯米团和桃酥，适合搭配淡茶。",
+      "lat": 0.249,
+      "lng": 0.180587,
+      "crs": "synthetic",
+      "poi_id": 8,
+      "source": "虚构演示数据",
+      "evidence": "示例菜单和人均均由程序设定，仅用于演示匹配逻辑。",
+      "note": "虚构店铺，坐标仅作图示，不可用于导航。",
+      "url": "",
+      "list_url": "",
+      "culture_url": "",
+      "other": [],
+      "active": true,
+      "conflict": false,
+      "reason": "",
+      "checked": "",
+      "verified": false,
+      "review_status": "pending",
+      "review_date": ""
+    },
+    {
+      "id": "DEMO09",
+      "name": "示例·青梅小馆",
+      "district": "丙街区",
+      "address": "虚构位置 · 丙街区示例点 3",
+      "price": 38,
+      "other_price": null,
+      "cap": 38,
+      "dishes": [
+        "青梅焖鸭",
+        "豉香排骨",
+        "芋头蒸肉",
+        "香葱豆腐"
+      ],
+      "taste": [
+        "鸭肉",
+        "家常",
+        "咸香",
+        "排骨",
+        "豆腐"
+      ],
+      "tags": [
+        "鸭肉",
+        "家常",
+        "咸香",
+        "排骨",
+        "豆腐"
+      ],
+      "culture": "青梅微酸，给慢焖的鸭肉添一点果香。",
+      "lat": 0.238,
+      "lng": 0.168172,
+      "crs": "synthetic",
+      "poi_id": 9,
+      "source": "虚构演示数据",
+      "evidence": "示例菜单和人均均由程序设定，仅用于演示匹配逻辑。",
+      "note": "虚构店铺，坐标仅作图示，不可用于导航。",
+      "url": "",
+      "list_url": "",
+      "culture_url": "",
+      "other": [],
+      "active": true,
+      "conflict": false,
+      "reason": "",
+      "checked": "",
+      "verified": false,
+      "review_status": "pending",
+      "review_date": ""
+    },
+    {
+      "id": "DEMO10",
+      "name": "示例·麦穗小店",
+      "district": "丁街区",
+      "address": "虚构位置 · 丁街区示例点 1",
+      "price": 15,
+      "other_price": null,
+      "cap": 15,
+      "dishes": [
+        "麻辣豆腐",
+        "小葱拌面",
+        "香辣豆干",
+        "烤土豆"
+      ],
+      "taste": [
+        "麻辣",
+        "豆腐",
+        "小吃",
+        "香辣"
+      ],
+      "tags": [
+        "麻辣",
+        "豆腐",
+        "小吃",
+        "香辣"
+      ],
+      "culture": "脆豆干和软豆腐，同样的豆香，两种口感。",
+      "lat": 0.208,
+      "lng": 0.230248,
+      "crs": "synthetic",
+      "poi_id": 10,
+      "source": "虚构演示数据",
+      "evidence": "示例菜单和人均均由程序设定，仅用于演示匹配逻辑。",
+      "note": "虚构店铺，坐标仅作图示，不可用于导航。",
+      "url": "",
+      "list_url": "",
+      "culture_url": "",
+      "other": [],
+      "active": true,
+      "conflict": false,
+      "reason": "",
+      "checked": "",
+      "verified": false,
+      "review_status": "pending",
+      "review_date": ""
+    },
+    {
+      "id": "DEMO11",
+      "name": "示例·浅湾鱼铺",
+      "district": "丁街区",
+      "address": "虚构位置 · 丁街区示例点 2",
+      "price": 22,
+      "other_price": null,
+      "cap": 22,
+      "dishes": [
+        "鲜鱼米粉",
+        "丝瓜鱼汤",
+        "清蒸鱼片",
+        "小菜粥"
+      ],
+      "taste": [
+        "鱼",
+        "米粉",
+        "清淡",
+        "鲜香",
+        "粥"
+      ],
+      "tags": [
+        "鱼",
+        "米粉",
+        "清淡",
+        "鲜香",
+        "粥"
+      ],
+      "culture": "鲜鱼汤煮粉，配丝瓜和一小碟青菜。",
+      "lat": 0.203,
+      "lng": 0.248307,
+      "crs": "synthetic",
+      "poi_id": 11,
+      "source": "虚构演示数据",
+      "evidence": "示例菜单和人均均由程序设定，仅用于演示匹配逻辑。",
+      "note": "虚构店铺，坐标仅作图示，不可用于导航。",
+      "url": "",
+      "list_url": "",
+      "culture_url": "",
+      "other": [],
+      "active": true,
+      "conflict": false,
+      "reason": "",
+      "checked": "",
+      "verified": false,
+      "review_status": "pending",
+      "review_date": ""
+    },
+    {
+      "id": "DEMO12",
+      "name": "示例·晚风食摊",
+      "district": "丁街区",
+      "address": "虚构位置 · 丁街区示例点 3",
+      "price": 58,
+      "other_price": null,
+      "cap": 58,
+      "dishes": [
+        "香辣小虾",
+        "炒嗦螺",
+        "蒜香花甲",
+        "青椒鱿鱼"
+      ],
+      "taste": [
+        "嗦螺",
+        "海鲜",
+        "香辣",
+        "小炒"
+      ],
+      "tags": [
+        "嗦螺",
+        "海鲜",
+        "香辣",
+        "小炒"
+      ],
+      "culture": "先上蒜香花甲，再尝辛香的小虾和嗦螺。",
+      "lat": 0.192,
+      "lng": 0.235892,
+      "crs": "synthetic",
+      "poi_id": 12,
+      "source": "虚构演示数据",
+      "evidence": "示例菜单和人均均由程序设定，仅用于演示匹配逻辑。",
+      "note": "虚构店铺，坐标仅作图示，不可用于导航。",
+      "url": "",
+      "list_url": "",
+      "culture_url": "",
+      "other": [],
+      "active": true,
+      "conflict": false,
+      "reason": "",
+      "checked": "",
+      "verified": false,
+      "review_status": "pending",
+      "review_date": ""
+    },
+    {
+      "id": "DEMO13",
+      "name": "示例·稻香食堂",
+      "district": "戊街区",
+      "address": "虚构位置 · 戊街区示例点 1",
+      "price": 19,
+      "other_price": null,
+      "cap": 19,
+      "dishes": [
+        "腊肉炒米粉",
+        "酸辣藕丁",
+        "煎鸡蛋",
+        "蒸红薯"
+      ],
+      "taste": [
+        "家常",
+        "米粉",
+        "腊肉",
+        "腊味",
+        "酸辣"
+      ],
+      "tags": [
+        "家常",
+        "米粉",
+        "腊肉",
+        "腊味",
+        "酸辣"
+      ],
+      "culture": "一盘炒米粉搭配脆藕丁，适合当作简餐。",
+      "lat": 0.231,
+      "lng": 0.356659,
+      "crs": "synthetic",
+      "poi_id": 13,
+      "source": "虚构演示数据",
+      "evidence": "示例菜单和人均均由程序设定，仅用于演示匹配逻辑。",
+      "note": "虚构店铺，坐标仅作图示，不可用于导航。",
+      "url": "",
+      "list_url": "",
+      "culture_url": "",
+      "other": [],
+      "active": true,
+      "conflict": false,
+      "reason": "",
+      "checked": "",
+      "verified": false,
+      "review_status": "pending",
+      "review_date": ""
+    },
+    {
+      "id": "DEMO14",
+      "name": "示例·山茶灶房",
+      "district": "戊街区",
+      "address": "虚构位置 · 戊街区示例点 2",
+      "price": 35,
+      "other_price": null,
+      "cap": 35,
+      "dishes": [
+        "山茶油焖鸡",
+        "蒜香鸡翅",
+        "冬瓜汤",
+        "葱油拌饭"
+      ],
+      "taste": [
+        "鸡肉",
+        "咸香",
+        "家常",
+        "鲜香"
+      ],
+      "tags": [
+        "鸡肉",
+        "咸香",
+        "家常",
+        "鲜香"
+      ],
+      "culture": "把鸡肉焖出的汁水浇在葱油饭上。",
+      "lat": 0.226,
+      "lng": 0.374718,
+      "crs": "synthetic",
+      "poi_id": 14,
+      "source": "虚构演示数据",
+      "evidence": "示例菜单和人均均由程序设定，仅用于演示匹配逻辑。",
+      "note": "虚构店铺，坐标仅作图示，不可用于导航。",
+      "url": "",
+      "list_url": "",
+      "culture_url": "",
+      "other": [],
+      "active": true,
+      "conflict": false,
+      "reason": "",
+      "checked": "",
+      "verified": false,
+      "review_status": "pending",
+      "review_date": ""
+    },
+    {
+      "id": "DEMO15",
+      "name": "示例·橙花茶亭",
+      "district": "戊街区",
+      "address": "虚构位置 · 戊街区示例点 3",
+      "price": 20,
+      "other_price": null,
+      "cap": 20,
+      "dishes": [
+        "橙花奶茶",
+        "柠檬茶",
+        "花生饼",
+        "芋泥卷"
+      ],
+      "taste": [
+        "茶点",
+        "甜点",
+        "香甜",
+        "软糯"
+      ],
+      "tags": [
+        "茶点",
+        "甜点",
+        "香甜",
+        "软糯"
+      ],
+      "culture": "午后切一块芋泥卷，配上清香的柠檬茶。",
+      "lat": 0.215,
+      "lng": 0.362302,
+      "crs": "synthetic",
+      "poi_id": 15,
+      "source": "虚构演示数据",
+      "evidence": "示例菜单和人均均由程序设定，仅用于演示匹配逻辑。",
+      "note": "虚构店铺，坐标仅作图示，不可用于导航。",
+      "url": "",
+      "list_url": "",
+      "culture_url": "",
+      "other": [],
+      "active": true,
+      "conflict": false,
+      "reason": "",
+      "checked": "",
+      "verified": false,
+      "review_status": "pending",
+      "review_date": ""
+    }
+  ],
+  "borders": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "甲街区",
+        "centroid": [
+          0.525959,
+          0.247
+        ]
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                0.448081,
+                0.263
+              ],
+              [
+                0.46614,
+                0.202
+              ],
+              [
+                0.501129,
+                0.217
+              ],
+              [
+                0.569977,
+                0.189
+              ],
+              [
+                0.64447,
+                0.216
+              ],
+              [
+                0.611738,
+                0.252
+              ],
+              [
+                0.624153,
+                0.295
+              ],
+              [
+                0.582393,
+                0.321
+              ],
+              [
+                0.573363,
+                0.355
+              ],
+              [
+                0.505643,
+                0.378
+              ],
+              [
+                0.436795,
+                0.345
+              ],
+              [
+                0.448081,
+                0.263
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "乙街区",
+        "centroid": [
+          0.521445,
+          0.14
+        ]
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                0.428894,
+                0.154
+              ],
+              [
+                0.414221,
+                0.11
+              ],
+              [
+                0.458239,
+                0.102
+              ],
+              [
+                0.503386,
+                0.063
+              ],
+              [
+                0.566591,
+                0.039
+              ],
+              [
+                0.637698,
+                0.074
+              ],
+              [
+                0.62754,
+                0.108
+              ],
+              [
+                0.659142,
+                0.137
+              ],
+              [
+                0.620767,
+                0.173
+              ],
+              [
+                0.64447,
+                0.216
+              ],
+              [
+                0.569977,
+                0.189
+              ],
+              [
+                0.501129,
+                0.217
+              ],
+              [
+                0.46614,
+                0.202
+              ],
+              [
+                0.428894,
+                0.154
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "丙街区",
+        "centroid": [
+          0.170429,
+          0.248
+        ]
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                0.060948,
+                0.255
+              ],
+              [
+                0.092551,
+                0.216
+              ],
+              [
+                0.137698,
+                0.203
+              ],
+              [
+                0.174944,
+                0.237
+              ],
+              [
+                0.223476,
+                0.23
+              ],
+              [
+                0.281038,
+                0.253
+              ],
+              [
+                0.267494,
+                0.282
+              ],
+              [
+                0.293454,
+                0.335
+              ],
+              [
+                0.260722,
+                0.388
+              ],
+              [
+                0.21219,
+                0.379
+              ],
+              [
+                0.173815,
+                0.404
+              ],
+              [
+                0.136569,
+                0.357
+              ],
+              [
+                0.082393,
+                0.35
+              ],
+              [
+                0.040632,
+                0.294
+              ],
+              [
+                0.060948,
+                0.255
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "丁街区",
+        "centroid": [
+          0.238149,
+          0.202
+        ]
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                0.126411,
+                0.18
+              ],
+              [
+                0.172686,
+                0.158
+              ],
+              [
+                0.197517,
+                0.122
+              ],
+              [
+                0.248307,
+                0.101
+              ],
+              [
+                0.292325,
+                0.137
+              ],
+              [
+                0.320542,
+                0.146
+              ],
+              [
+                0.341986,
+                0.19
+              ],
+              [
+                0.31377,
+                0.208
+              ],
+              [
+                0.281038,
+                0.253
+              ],
+              [
+                0.223476,
+                0.23
+              ],
+              [
+                0.174944,
+                0.237
+              ],
+              [
+                0.137698,
+                0.203
+              ],
+              [
+                0.126411,
+                0.18
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "戊街区",
+        "centroid": [
+          0.36456,
+          0.225
+        ]
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                0.267494,
+                0.282
+              ],
+              [
+                0.281038,
+                0.253
+              ],
+              [
+                0.31377,
+                0.208
+              ],
+              [
+                0.341986,
+                0.19
+              ],
+              [
+                0.320542,
+                0.146
+              ],
+              [
+                0.36456,
+                0.14
+              ],
+              [
+                0.414221,
+                0.11
+              ],
+              [
+                0.428894,
+                0.154
+              ],
+              [
+                0.46614,
+                0.202
+              ],
+              [
+                0.448081,
+                0.263
+              ],
+              [
+                0.436795,
+                0.345
+              ],
+              [
+                0.395034,
+                0.338
+              ],
+              [
+                0.344244,
+                0.358
+              ],
+              [
+                0.293454,
+                0.335
+              ],
+              [
+                0.267494,
+                0.282
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
